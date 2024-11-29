@@ -82,7 +82,6 @@ git checkout -b <myBranch>
 git add <myChanges>
 git commit -m 'my commit message'
 
-
 git remote add origin git@github.com:cms-SK/cmssw.git 
 git push origin <myBranch>
 ```
