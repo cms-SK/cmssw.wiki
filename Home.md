@@ -1,6 +1,17 @@
 # Fork for Phase 2 ECAL Barrel Spike Killing algorithms development
 
-CMSSW needs additional external libraries, create those files
+## Prerequisites
+
+CMSSW needs additional external hls code to run
+```
+git clone https://gitlab.cern.ch/treis/ebswisscross
+git clone https://gitlab.cern.ch/treis/ebspiketagger
+
+cd ebswisscross/ && make lib && cd ../
+cd ebspiketagger/ && make lib && cd ../
+```
+
+help to make CMSSW be aware of those external libraries by creating those files
 
 <details>
 <summary>ebhls.xml</summary>
@@ -44,7 +55,8 @@ CMSSW needs additional external libraries, create those files
 ```
 </details>
 
-To check out & run code 
+## To check out & run code 
+
 ```
 cmsrel CMSSW_14_2_0_pre4
 cd CMSSW_14_2_0_pre4/src/
@@ -60,7 +72,10 @@ scram b -j16
 cmsRun SimCalorimetry/EcalEBTrigPrimProducers/test/test_EcalBarrelTPProducer_cfg.py
 ```
 
-In order to contribute please branch off and create pull requests into `SK-dev-14_2_0_pre4` 
+## Contribute
+
+In order to add code please branch off and create pull requests into `SK-dev-14_2_0_pre4` 
+
 ```
 git remote add origin git@github.com:cms-SK/cmssw.git 
 git checkout -b <myBranch>
