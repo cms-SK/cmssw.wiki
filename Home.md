@@ -9,7 +9,7 @@ CMSSW needs additional external libraries, create those files
 <tool name="EbHLS" version="0.1">
   <lib name="EbHLS"/>
   <client>
-    <environment name="HLS_BASE" default="/heplnw039/Xilinx/Vitis_HLS/2024.1/"/>
+    <environment name="HLS_BASE" default="/install/path/of/Xilinx/Vitis_HLS/2024.1/"/>
     <environment name="INCLUDE" default="$HLS_BASE/include/"/>
   </client>
 </tool>
@@ -22,7 +22,7 @@ CMSSW needs additional external libraries, create those files
 <tool name="EbSpikeTaggerHLS" version="0.1">
   <lib name="EbSpikeTaggerHLS"/>
   <client>
-    <environment name="HLS_BASE" default="/heplnw039/tschuh/sk/ebspiketagger/"/>
+    <environment name="HLS_BASE" default="/repo/path/of/ebspiketagger/"/>
     <environment name="LIBDIR" default="$HLS_BASE/lib/"/>
     <environment name="INCLUDE" default="$HLS_BASE/include/"/>
   </client>
@@ -36,7 +36,7 @@ CMSSW needs additional external libraries, create those files
 <tool name="EbSwissCrossHLS" version="0.1">
   <lib name="EbSwissCrossHLS"/>
   <client>
-    <environment name="HLS_BASE" default="/heplnw039/tschuh/sk/ebswisscross/"/>
+    <environment name="HLS_BASE" default="/repo/path/of/ebswisscross/"/>
     <environment name="LIBDIR" default="$HLS_BASE/lib/"/>
     <environment name="INCLUDE" default="$HLS_BASE/include/"/>
   </client>
