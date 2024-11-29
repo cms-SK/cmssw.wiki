@@ -1,4 +1,4 @@
-# Fork for Phase 2 ECAL Barrel Spike Killing algorithms development
+# CMSSW Fork for Phase 2 ECAL Barrel Spike Killing algorithms development
 
 ## Prerequisites
 
