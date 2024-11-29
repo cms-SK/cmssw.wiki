@@ -77,10 +77,13 @@ cmsRun SimCalorimetry/EcalEBTrigPrimProducers/test/test_EcalBarrelTPProducer_cfg
 In order to add code please branch off and create pull requests into `SK-dev-14_2_0_pre4` 
 
 ```
-git remote add origin git@github.com:cms-SK/cmssw.git 
 git checkout -b <myBranch>
+
 git add <myChanges>
 git commit -m 'my commit message'
+
+
+git remote add origin git@github.com:cms-SK/cmssw.git 
 git push origin <myBranch>
 ```
 
