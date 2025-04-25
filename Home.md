@@ -58,14 +58,14 @@ help to make CMSSW be aware of those external libraries by creating those files
 ## To check out & run code 
 
 ```
-cmsrel CMSSW_14_2_0_pre4
-cd CMSSW_14_2_0_pre4/src/
+cmsrel CMSSW_15_0_0
+cd CMSSW_15_0_0/src/
 cmsenv 
-git cms-checkout-topic -u cms-SK:SK-dev-14_2_0_pre4
+git cms-checkout-topic -u cms-SK:SK-dev-15_0_0
 
-scram setup ../../ebhls.xml
-scram setup ../../ebspiketagger.xml
-scram setup ../../ebsswisscross.xml
+#scram setup ../../ebhls.xml
+#scram setup ../../ebspiketagger.xml
+#scram setup ../../ebsswisscross.xml
 
 scram b -j16
 
