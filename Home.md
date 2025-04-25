@@ -2,7 +2,7 @@
 
 ## Prerequisites
 
-CMSSW needs additional external hls code to run
+If you want to run the hls algorithms you will need additional external hls code to run
 ```
 git clone https://gitlab.cern.ch/treis/ebswisscross
 git clone https://gitlab.cern.ch/treis/ebspiketagger
@@ -63,18 +63,21 @@ cd CMSSW_15_0_0/src/
 cmsenv 
 git cms-checkout-topic -u cms-SK:SK-dev-15_0_0
 
-#scram setup ../../ebhls.xml
-#scram setup ../../ebspiketagger.xml
-#scram setup ../../ebsswisscross.xml
+scram setup ../../ebhls.xml
+scram setup ../../ebspiketagger.xml
+scram setup ../../ebsswisscross.xml
 
 scram b -j16
 
+# to run thomas reis code
 cmsRun SimCalorimetry/EcalEBTrigPrimProducers/test/test_EcalBarrelTPProducer_cfg.py
+# to run emulation test
+cmsRun SimCalorimetry/EcalEBTrigPrimProducers/test/Demostrator_cfg.py
 ```
 
 ## Contribute
 
-In order to add code please branch off and create pull requests into `SK-dev-14_2_0_pre4` 
+In order to add code please branch off and create pull requests into `SK-dev-15_0_0 
 
 ```
 git checkout -b <myBranch>
@@ -86,8 +89,8 @@ git remote add origin git@github.com:cms-SK/cmssw.git
 git push origin <myBranch>
 ```
 
-When `SK-dev-14_2_0_pre4` got updated during branch off and PR please rebase your branch
+When `SK-dev-15_0_0_` got updated during branch off and PR please rebase your branch
 ```
-git cms-checkout-topic -u cms-SK:SK-dev-14_2_0_pre4
+git cms-checkout-topic -u cms-SK:SK-dev-15_0_0
 git cms-rebase-topic -u cms-SK:<myBranch>
 ```
